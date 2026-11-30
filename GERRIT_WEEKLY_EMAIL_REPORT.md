@@ -1,16 +1,16 @@
 # 📧 Gerrit Activity Report by Owner
-**Generated:** 2026-11-23 20:45:39 UTC
+**Generated:** 2026-11-30 21:51:09 UTC
 **Owner:** ed@tanous.net
-**Changes:** 3
+**Changes:** 2
 
 ---
 
 ## Owner: ed@tanous.net
-**Period:** 2026-11-16 to 2026-11-23 (7 days)
-**Changes:** 3
+**Period:** 2026-11-23 to 2026-11-30 (7 days)
+**Changes:** 2
 
 
-## ❌ Abandoned MRs (3)
+## ❌ Abandoned MRs (2)
 
 ### [WIP: New tidy checks](https://gerrit.openbmc.org/c/76003)
 - **Change #:** 76003
@@ -23,12 +23,6 @@
 - **Author:** Ed Tanous
 - **Project:** openbmc/bmcweb
 - **Updated:** 2026-11-23 08:03:50.000000000
-
-### [RFC: Add helper functions](https://gerrit.openbmc.org/c/84471)
-- **Change #:** 84471
-- **Author:** Ed Tanous
-- **Project:** openbmc/entity-manager
-- **Updated:** 2026-11-19 08:02:30.000000000
 
 ---
 
