@@ -1,114 +1,173 @@
 # 📊 Gerrit Activity Report
-**Generated:** 2026-12-03 10:53:37 UTC
+**Generated:** 2026-12-04 17:37:22 UTC
 **Projects:** openbmc/webui-vue, openbmc/phosphor-debug-collector, openbmc/phosphor-inventory-manager, openbmc/phosphor-logging, openbmc/bmcweb
-**Total Changes:** 29
+**Total Changes:** 36
 
 ---
 
 ## Project: [openbmc/webui-vue](https://gerrit.openbmc.org/q/project:openbmc/webui-vue)
-**Period:** 2026-12-02 to 2026-12-03 (1 day)
-**Changes:** 4
+**Period:** 2026-12-03 to 2026-12-04 (1 day)
+**Changes:** 3
 
-
-## ✅ Merged MRs (1)
-
-### [Dumps: Show size in GB, MB, KB or bytes](https://gerrit.openbmc.org/c/96820)
-- **Change #:** 96820
-- **Author:** Vedangi Mittal
-- **Changes:** +12 / -3 lines
-- **Updated:** 2026-12-02 02:26:40.000000000
 
 ## 🔍 Open MRs (3)
 
-### [network: Show duplex mode on interface page](https://gerrit.openbmc.org/c/94781)
+### [Remove unused ServerLedStore module](https://gerrit.openbmc.org/c/97668)
+- **Change #:** 97668
+- **Author:** Nishant Tiwari
+- **Updated:** 2026-12-04 10:58:20.000000000
+
+### [Network: Show duplex mode on interface page](https://gerrit.openbmc.org/c/94781)
 - **Change #:** 94781
 - **Author:** Aravinth Sri Krishna Raja Raghavan
-- **Updated:** 2026-12-03 09:10:38.000000000
+- **Updated:** 2026-12-03 09:14:35.000000000
 
 ### [Fix policy toggles not reverting on error](https://gerrit.openbmc.org/c/97534)
 - **Change #:** 97534
 - **Author:** Vedangi Mittal
 - **Updated:** 2026-12-03 04:42:23.000000000
 
-### [Register StatusIcon in the firmware version cards](https://gerrit.openbmc.org/c/94623)
-- **Change #:** 94623
-- **Author:** BillChanJabil
-- **Updated:** 2026-12-02 01:33:50.000000000
-
 ---
 
 ## Project: [openbmc/phosphor-debug-collector](https://gerrit.openbmc.org/q/project:openbmc/phosphor-debug-collector)
-**Period:** 2026-12-02 to 2026-12-03 (1 day)
-**Changes:** 3
+**Period:** 2026-12-03 to 2026-12-04 (1 day)
+**Changes:** 4
 
 
-## 🔍 Open MRs (2)
+## 🔍 Open MRs (4)
+
+### [openpower-dumps: use emplace for manager entries](https://gerrit.openbmc.org/c/97998)
+- **Change #:** 97998
+- **Author:** Suvedha Balamurali
+- **Updated:** 2026-12-03 10:11:58.000000000
+
+### [openpower-dumps: use nullptr instead of NULL](https://gerrit.openbmc.org/c/97995)
+- **Change #:** 97995
+- **Author:** Suvedha Balamurali
+- **Updated:** 2026-12-03 09:58:52.000000000
+
+### [openpower-dumps: use nullptr instead of NULL](https://gerrit.openbmc.org/c/97993)
+- **Change #:** 97993
+- **Author:** Suvedha Balamurali
+- **Updated:** 2026-12-03 09:55:40.000000000
 
 ### [Add Suvedha Balamurali as a Reviewer](https://gerrit.openbmc.org/c/97763)
 - **Change #:** 97763
 - **Author:** Suvedha Balamurali
 - **Updated:** 2026-12-03 06:49:02.000000000
 
-### [dump: Add system dump entry class](https://gerrit.openbmc.org/c/91309)
-- **Change #:** 91309
-- **Author:** ChauLy-Vietnam
-- **Updated:** 2026-12-02 08:17:11.000000000
-
-## 🚧 Work In Progress (1)
-
-### [OpenPOWER: Introduce unified dump manager](https://gerrit.openbmc.org/c/71405)
-- **Change #:** 71405
-- **Author:** Dhruvaraj S
-- **Updated:** 2026-12-02 08:17:13.000000000
-
 ---
 
 ## Project: [openbmc/phosphor-inventory-manager](https://gerrit.openbmc.org/q/project:openbmc/phosphor-inventory-manager)
-**Period:** 2026-12-02 to 2026-12-03 (1 day)
+**Period:** 2026-12-03 to 2026-12-04 (1 day)
 **Changes:** 0
 
 
 ---
 
 ## Project: [openbmc/phosphor-logging](https://gerrit.openbmc.org/q/project:openbmc/phosphor-logging)
-**Period:** 2026-12-02 to 2026-12-03 (1 day)
+**Period:** 2026-12-03 to 2026-12-04 (1 day)
 **Changes:** 1
 
 
-## 🚧 Work In Progress (1)
+## 🔍 Open MRs (1)
 
-### [lg2: add runtime log control via LogControl1](https://gerrit.openbmc.org/c/97685)
-- **Change #:** 97685
-- **Author:** Palaniappan Arunachalam
-- **Updated:** 2026-12-02 09:25:53.000000000
+### [pel: derive transport types from ObjectManager](https://gerrit.openbmc.org/c/96357)
+- **Change #:** 96357
+- **Author:** Alexander
+- **Updated:** 2026-12-04 14:44:30.000000000
 
 ---
 
 ## Project: [openbmc/bmcweb](https://gerrit.openbmc.org/q/project:openbmc/bmcweb)
-**Period:** 2026-12-02 to 2026-12-03 (1 day)
-**Changes:** 21
+**Period:** 2026-12-03 to 2026-12-04 (1 day)
+**Changes:** 28
 
 
-## ✅ Merged MRs (2)
+## ✅ Merged MRs (1)
 
-### [OWNERS: add myself as a reviewer](https://gerrit.openbmc.org/c/97777)
-- **Change #:** 97777
+### [update service: related item by association](https://gerrit.openbmc.org/c/82485)
+- **Change #:** 82485
+- **Author:** Alexander
+- **Changes:** +129 / -17 lines
+- **Updated:** 2026-12-04 16:02:39.000000000
+
+## 🔍 Open MRs (25)
+
+### [redfish: Expose count metrics in chassis Sensors](https://gerrit.openbmc.org/c/98089)
+- **Change #:** 98089
+- **Author:** meghan1006
+- **Updated:** 2026-12-04 14:13:26.000000000
+
+### [Add Attributes property under Bios routes](https://gerrit.openbmc.org/c/79698)
+- **Change #:** 79698
+- **Author:** Prithvi Pai
+- **Updated:** 2026-12-04 14:04:21.000000000
+
+### [Redfish: Preserve first ProcessorSummary Model val](https://gerrit.openbmc.org/c/98048)
+- **Change #:** 98048
+- **Author:** Jayaprakash Mutyala
+- **Updated:** 2026-12-04 13:26:18.000000000
+
+### [parse_registries: Add Device message registry](https://gerrit.openbmc.org/c/96399)
+- **Change #:** 96399
+- **Author:** Eric Yang
+- **Updated:** 2026-12-04 12:13:50.000000000
+
+### [secure_boot: add PATCH support](https://gerrit.openbmc.org/c/94120)
+- **Change #:** 94120
+- **Author:** Dhruv Goyal
+- **Updated:** 2026-12-04 09:24:15.000000000
+
+### [redfish_aggregator: Symmetric aggregation support](https://gerrit.openbmc.org/c/71685)
+- **Change #:** 71685
+- **Author:** Abhilash Raju
+- **Updated:** 2026-12-04 05:29:42.000000000
+
+### [SSL: Update ciphersuite to Mozilla v6.0 guidelines](https://gerrit.openbmc.org/c/96168)
+- **Change #:** 96168
+- **Author:** Mayank Metha
+- **Updated:** 2026-12-04 05:28:36.000000000
+
+### [bmcweb: use Item.PCIeFunction for PCIeFunction GET](https://gerrit.openbmc.org/c/92323)
+- **Change #:** 92323
+- **Author:** Ender
+- **Updated:** 2026-12-04 03:29:56.000000000
+
+### [chassis: Use association for Chassis.Reset Action](https://gerrit.openbmc.org/c/96296)
+- **Change #:** 96296
+- **Author:** Janet Adkins
+- **Updated:** 2026-12-03 22:11:04.000000000
+
+### [chassis: Refactored ResetType lambdas](https://gerrit.openbmc.org/c/96295)
+- **Change #:** 96295
+- **Author:** Janet Adkins
+- **Updated:** 2026-12-03 21:45:05.000000000
+
+### [redfish: Map Enabled to Redfish Disabled](https://gerrit.openbmc.org/c/94994)
+- **Change #:** 94994
+- **Author:** Justin Nguyen
+- **Updated:** 2026-12-03 19:49:40.000000000
+
+### [power_subsystem: populate CapacityWatts from power supplies](https://gerrit.openbmc.org/c/97538)
+- **Change #:** 97538
+- **Author:** Jim Fang
+- **Updated:** 2026-12-03 17:34:57.000000000
+
+### [redfish_sessions: Fix empty Roles on session GET](https://gerrit.openbmc.org/c/97990)
+- **Change #:** 97990
 - **Author:** shivrajnt
-- **Changes:** +1 / -0 lines
-- **Updated:** 2026-12-02 05:09:25.000000000
+- **Updated:** 2026-12-03 16:26:10.000000000
 
-### [OWNERS: add myself as a reviewer](https://gerrit.openbmc.org/c/97777)
-- **Change #:** 97777
-- **Author:** shivrajnt
-- **Changes:** +1 / -0 lines
-- **Updated:** 2026-12-02 05:09:25.000000000
-
-## 🔍 Open MRs (18)
+### [Preserve default gateway on non-DHCP PATCH](https://gerrit.openbmc.org/c/98012)
+- **Change #:** 98012
+- **Author:** Revathi Raja
+- **Updated:** 2026-12-03 12:40:12.000000000
 
 ### [Filter IPv6StaticDefaultGateways by protocol](https://gerrit.openbmc.org/c/97917)
 - **Change #:** 97917
 - **Author:** Revathi Raja
-- **Updated:** 2026-12-03 08:07:51.000000000
+- **Updated:** 2026-12-03 12:24:01.000000000
 
 ### [port: add SFP and link properties](https://gerrit.openbmc.org/c/96676)
 - **Change #:** 96676
@@ -160,47 +219,19 @@
 - **Author:** Revathi Raja
 - **Updated:** 2026-12-03 02:13:19.000000000
 
-### [EventService: snapshot subscribers before dispatch](https://gerrit.openbmc.org/c/97318)
-- **Change #:** 97318
-- **Author:** Aditya Gupta
-- **Updated:** 2026-12-02 20:26:10.000000000
-
-### [SessionService: filter session collection by owner](https://gerrit.openbmc.org/c/97317)
-- **Change #:** 97317
-- **Author:** Aditya Gupta
-- **Updated:** 2026-12-02 20:25:48.000000000
-
-### [parse_registries: Add Device message registry](https://gerrit.openbmc.org/c/96399)
-- **Change #:** 96399
-- **Author:** Eric Yang
-- **Updated:** 2026-12-02 17:48:57.000000000
-
-### [redfish_aggregator: Support MTLS AuthType and Protocol](https://gerrit.openbmc.org/c/97276)
-- **Change #:** 97276
-- **Author:** Abhilash Raju
-- **Updated:** 2026-12-02 11:43:13.000000000
-
-### [port: add NIC, PCIe link and transceiver metrics](https://gerrit.openbmc.org/c/96675)
-- **Change #:** 96675
-- **Author:** andychung113
-- **Updated:** 2026-12-02 06:21:16.000000000
-
-### [storage: Use contained_by association for Drive chassis link](https://gerrit.openbmc.org/c/95055)
-- **Change #:** 95055
-- **Author:** Zane Li
-- **Updated:** 2026-12-02 05:48:05.000000000
-
-### [SSL: Update ciphersuite to Mozilla v6.0 guidelines](https://gerrit.openbmc.org/c/96168)
-- **Change #:** 96168
-- **Author:** Mayank Metha
-- **Updated:** 2026-12-02 03:03:43.000000000
-
 ## 🚧 Work In Progress (1)
 
-### [Serialize If-Match requests to the same resource](https://gerrit.openbmc.org/c/97932)
-- **Change #:** 97932
-- **Author:** Tan Siewert
-- **Updated:** 2026-12-02 12:27:05.000000000
+### [RBMC: Implement Manager.ForceFailover](https://gerrit.openbmc.org/c/98054)
+- **Change #:** 98054
+- **Author:** Justin Nguyen
+- **Updated:** 2026-12-03 22:22:17.000000000
+
+## ❌ Abandoned MRs (1)
+
+### [Enable TrustedComponents routes](https://gerrit.openbmc.org/c/79157)
+- **Change #:** 79157
+- **Author:** Prithvi Pai
+- **Updated:** 2026-12-03 15:34:22.000000000
 
 ---
 
