@@ -1,13 +1,13 @@
 # 📊 Gerrit Activity Report
-**Generated:** 2026-12-07 22:22:19 UTC
+**Generated:** 2026-12-08 21:02:51 UTC
 **Projects:** openbmc/webui-vue, openbmc/phosphor-debug-collector, openbmc/phosphor-inventory-manager, openbmc/phosphor-logging, openbmc/bmcweb
-**Total Changes:** 42
+**Total Changes:** 62
 
 ---
 
 ## Project: [openbmc/webui-vue](https://gerrit.openbmc.org/q/project:openbmc/webui-vue)
-**Period:** 2026-12-06 to 2026-12-07 (1 day)
-**Changes:** 8
+**Period:** 2026-12-07 to 2026-12-08 (1 day)
+**Changes:** 10
 
 
 ## ✅ Merged MRs (1)
@@ -18,7 +18,17 @@
 - **Changes:** +0 / -54 lines
 - **Updated:** 2026-12-07 04:33:18.000000000
 
-## 🔍 Open MRs (7)
+## 🔍 Open MRs (9)
+
+### [Updated Reboot BMC Notification Messages](https://gerrit.openbmc.org/c/91086)
+- **Change #:** 91086
+- **Author:** Nishant Tiwari
+- **Updated:** 2026-12-08 13:50:46.000000000
+
+### [Network: Revert global network toggles when the save fails](https://gerrit.openbmc.org/c/97824)
+- **Change #:** 97824
+- **Author:** Nikhil Ashoka
+- **Updated:** 2026-12-08 07:16:05.000000000
 
 ### [Fix policy toggles not reverting on error](https://gerrit.openbmc.org/c/97534)
 - **Change #:** 97534
@@ -58,48 +68,56 @@
 ---
 
 ## Project: [openbmc/phosphor-debug-collector](https://gerrit.openbmc.org/q/project:openbmc/phosphor-debug-collector)
-**Period:** 2026-12-06 to 2026-12-07 (1 day)
-**Changes:** 10
+**Period:** 2026-12-07 to 2026-12-08 (1 day)
+**Changes:** 12
 
 
-## 🔍 Open MRs (6)
+## 🔍 Open MRs (9)
+
+### [dreport: Prevent command injection via the core file path](https://gerrit.openbmc.org/c/98216)
+- **Change #:** 98216
+- **Author:** bvanassche
+- **Updated:** 2026-12-08 17:40:42.000000000
+
+### [bmc-dump: restrict the core and ramoops dump paths](https://gerrit.openbmc.org/c/96770)
+- **Change #:** 96770
+- **Author:** bvanassche
+- **Updated:** 2026-12-08 17:40:34.000000000
+
+### [bmc-dump: catch exceptions from createDump in the elog watcher](https://gerrit.openbmc.org/c/98150)
+- **Change #:** 98150
+- **Author:** bvanassche
+- **Updated:** 2026-12-08 17:40:31.000000000
+
+### [bmc-dump: validate the FilePath parameter of CreateDump](https://gerrit.openbmc.org/c/96769)
+- **Change #:** 96769
+- **Author:** bvanassche
+- **Updated:** 2026-12-08 17:40:18.000000000
+
+### [dreport: prevent option and command injection via the elog path](https://gerrit.openbmc.org/c/96768)
+- **Change #:** 96768
+- **Author:** bvanassche
+- **Updated:** 2026-12-08 17:37:10.000000000
+
+### [ramoops: refactor handling and add manager tests](https://gerrit.openbmc.org/c/96088)
+- **Change #:** 96088
+- **Author:** Suvedha Balamurali
+- **Updated:** 2026-12-08 09:16:42.000000000
+
+### [dump: share CreateDump parameter construction](https://gerrit.openbmc.org/c/96151)
+- **Change #:** 96151
+- **Author:** Suvedha Balamurali
+- **Updated:** 2026-12-08 09:03:42.000000000
+
+### [faultlog: Implement SEL commit and gather dump file](https://gerrit.openbmc.org/c/97399)
+- **Change #:** 97399
+- **Author:** LeoYangQuanta
+- **Updated:** 2026-12-08 01:37:41.000000000
 
 ### [dump: use std::bind_front for watch callbacks](https://gerrit.openbmc.org/c/98145)
 - **Change #:** 98145
 - **Author:** Suvedha Balamurali
 - **Updated:** 2026-12-07 17:32:40.000000000
-
-### [bmc-dump: validate the FilePath parameter of CreateDump](https://gerrit.openbmc.org/c/96769)
-- **Change #:** 96769
-- **Author:** bvanassche
-- **Updated:** 2026-12-07 16:19:07.000000000
-
-### [bmc-dump: catch exceptions from createDump in the elog watcher](https://gerrit.openbmc.org/c/98150)
-- **Change #:** 98150
-- **Author:** bvanassche
-- **Updated:** 2026-12-07 16:18:16.000000000
-
-### [bmc-dump: restrict the core and ramoops dump paths](https://gerrit.openbmc.org/c/96770)
-- **Change #:** 96770
-- **Author:** bvanassche
-- **Updated:** 2026-12-07 16:18:10.000000000
-
-### [dreport: prevent option and command injection via the elog path](https://gerrit.openbmc.org/c/96768)
-- **Change #:** 96768
-- **Author:** bvanassche
-- **Updated:** 2026-12-07 16:17:57.000000000
-
-### [dump: share CreateDump parameter construction](https://gerrit.openbmc.org/c/96151)
-- **Change #:** 96151
-- **Author:** Suvedha Balamurali
-- **Updated:** 2026-12-07 15:17:20.000000000
-
-## 🚧 Work In Progress (1)
-
-### [faultlog: Implement SEL to notify users](https://gerrit.openbmc.org/c/97399)
-- **Change #:** 97399
-- **Author:** LeoYangQuanta
-- **Updated:** 2026-12-07 19:42:31.000000000
 
 ## ❌ Abandoned MRs (3)
 
@@ -121,22 +139,41 @@
 ---
 
 ## Project: [openbmc/phosphor-inventory-manager](https://gerrit.openbmc.org/q/project:openbmc/phosphor-inventory-manager)
-**Period:** 2026-12-06 to 2026-12-07 (1 day)
+**Period:** 2026-12-07 to 2026-12-08 (1 day)
 **Changes:** 0
 
 
 ---
 
 ## Project: [openbmc/phosphor-logging](https://gerrit.openbmc.org/q/project:openbmc/phosphor-logging)
-**Period:** 2026-12-06 to 2026-12-07 (1 day)
-**Changes:** 0
+**Period:** 2026-12-07 to 2026-12-08 (1 day)
+**Changes:** 3
 
+
+## 🔍 Open MRs (2)
+
+### [log_manager: use Entry::Level in g_errLevelMap](https://gerrit.openbmc.org/c/93353)
+- **Change #:** 93353
+- **Author:** Palaniappan Arunachalam
+- **Updated:** 2026-12-08 07:13:57.000000000
+
+### [log_manager: move cleared entry files to a trash directory](https://gerrit.openbmc.org/c/96896)
+- **Change #:** 96896
+- **Author:** aasaitha0219
+- **Updated:** 2026-12-08 01:45:02.000000000
+
+## ❌ Abandoned MRs (1)
+
+### [log_manager: stage artifacts too, keep kept-entry files safe](https://gerrit.openbmc.org/c/96897)
+- **Change #:** 96897
+- **Author:** aasaitha0219
+- **Updated:** 2026-12-08 01:16:23.000000000
 
 ---
 
 ## Project: [openbmc/bmcweb](https://gerrit.openbmc.org/q/project:openbmc/bmcweb)
-**Period:** 2026-12-06 to 2026-12-07 (1 day)
-**Changes:** 24
+**Period:** 2026-12-07 to 2026-12-08 (1 day)
+**Changes:** 37
 
 
 ## ✅ Merged MRs (1)
@@ -147,7 +184,77 @@
 - **Changes:** +129 / -17 lines
 - **Updated:** 2026-12-07 12:45:27.000000000
 
-## 🔍 Open MRs (17)
+## 🔍 Open MRs (28)
+
+### [chassis: Add chassis state/inventory association](https://gerrit.openbmc.org/c/93461)
+- **Change #:** 93461
+- **Author:** Crystal Huang
+- **Updated:** 2026-12-08 20:57:19.000000000
+
+### [Multi-host Storage Controller Collection Get](https://gerrit.openbmc.org/c/95027)
+- **Change #:** 95027
+- **Author:** bencenagy-9esec
+- **Updated:** 2026-12-08 20:20:44.000000000
+
+### [Enable multi-host storage URI](https://gerrit.openbmc.org/c/95025)
+- **Change #:** 95025
+- **Author:** bencenagy-9esec
+- **Updated:** 2026-12-08 15:26:30.000000000
+
+### [Multi-host Storage Item Get](https://gerrit.openbmc.org/c/95026)
+- **Change #:** 95026
+- **Author:** bencenagy-9esec
+- **Updated:** 2026-12-08 15:26:07.000000000
+
+### [Multi-host Storage Collection Get](https://gerrit.openbmc.org/c/91643)
+- **Change #:** 91643
+- **Author:** bencenagy-9esec
+- **Updated:** 2026-12-08 15:25:56.000000000
+
+### [Preserve static gateway matching prior value](https://gerrit.openbmc.org/c/98205)
+- **Change #:** 98205
+- **Author:** Revathi Raja
+- **Updated:** 2026-12-08 12:06:42.000000000
+
+### [AccountService: Return 403 for ConfigureSelf](https://gerrit.openbmc.org/c/94019)
+- **Change #:** 94019
+- **Author:** Palaniappan Arunachalam
+- **Updated:** 2026-12-08 11:01:31.000000000
+
+### [Avoid recreating unchanged IPv6 gateway](https://gerrit.openbmc.org/c/98184)
+- **Change #:** 98184
+- **Author:** rashidmp
+- **Updated:** 2026-12-08 08:41:54.000000000
+
+### [http2: Use image payload limit for firmware upload](https://gerrit.openbmc.org/c/98144)
+- **Change #:** 98144
+- **Author:** udayx.chandra.p.g
+- **Updated:** 2026-12-08 07:38:48.000000000
+
+### [Filter IPv6StaticDefaultGateways by protocol](https://gerrit.openbmc.org/c/97917)
+- **Change #:** 97917
+- **Author:** Revathi Raja
+- **Updated:** 2026-12-08 05:59:45.000000000
+
+### [redfish_aggregator: Symmetric aggregation support](https://gerrit.openbmc.org/c/71685)
+- **Change #:** 71685
+- **Author:** Abhilash Raju
+- **Updated:** 2026-12-08 04:50:33.000000000
+
+### [port: look up port metrics through a table](https://gerrit.openbmc.org/c/93495)
+- **Change #:** 93495
+- **Author:** Ender
+- **Updated:** 2026-12-08 04:39:20.000000000
+
+### [port: add PCIeMetrics to switch port metrics](https://gerrit.openbmc.org/c/97513)
+- **Change #:** 97513
+- **Author:** Ender
+- **Updated:** 2026-12-08 04:39:04.000000000
+
+### [SSL: Update ciphersuite to Mozilla v6.0 guidelines](https://gerrit.openbmc.org/c/96168)
+- **Change #:** 96168
+- **Author:** Mayank Metha
+- **Updated:** 2026-12-08 03:57:02.000000000
 
 ### [EventService: snapshot subscribers before dispatch](https://gerrit.openbmc.org/c/97318)
 - **Change #:** 97318
@@ -178,11 +285,6 @@
 - **Change #:** 98089
 - **Author:** meghan1006
 - **Updated:** 2026-12-07 16:05:05.000000000
-
-### [http2: Use image payload limit for firmware upload](https://gerrit.openbmc.org/c/98144)
-- **Change #:** 98144
-- **Author:** udayx.chandra.p.g
-- **Updated:** 2026-12-07 15:28:10.000000000
 
 ### [redfish: Map Enabled to Redfish Disabled](https://gerrit.openbmc.org/c/94994)
 - **Change #:** 94994
@@ -224,17 +326,17 @@
 - **Author:** andychung113
 - **Updated:** 2026-12-07 07:59:27.000000000
 
-### [port: look up port metrics through a table](https://gerrit.openbmc.org/c/93495)
-- **Change #:** 93495
+## 🚧 Work In Progress (8)
+
+### [Multi-host Storage Controller Get](https://gerrit.openbmc.org/c/96076)
+- **Change #:** 96076
+- **Author:** bencenagy-9esec
+- **Updated:** 2026-12-08 20:17:21.000000000
+
+### [port: add per-lane CDR errors to port metrics](https://gerrit.openbmc.org/c/98175)
+- **Change #:** 98175
 - **Author:** Ender
-- **Updated:** 2026-12-07 07:54:50.000000000
-
-### [Enable BIOS Password change action](https://gerrit.openbmc.org/c/79342)
-- **Change #:** 79342
-- **Author:** Prithvi Pai
-- **Updated:** 2026-12-06 16:47:37.000000000
-
-## 🚧 Work In Progress (6)
+- **Updated:** 2026-12-08 05:08:38.000000000
 
 ### [RBMC: Implement Manager.ForceFailover](https://gerrit.openbmc.org/c/98054)
 - **Change #:** 98054
