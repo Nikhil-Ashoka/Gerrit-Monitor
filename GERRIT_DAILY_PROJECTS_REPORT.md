@@ -1,81 +1,61 @@
 # 📊 Gerrit Activity Report
-**Generated:** 2026-12-13 00:46:49 UTC
+**Generated:** 2026-12-14 00:23:45 UTC
 **Projects:** openbmc/webui-vue, openbmc/phosphor-debug-collector, openbmc/phosphor-inventory-manager, openbmc/phosphor-logging, openbmc/bmcweb
-**Total Changes:** 6
+**Total Changes:** 3
 
 ---
 
 ## Project: [openbmc/webui-vue](https://gerrit.openbmc.org/q/project:openbmc/webui-vue)
-**Period:** 2026-12-12 to 2026-12-13 (1 day)
+**Period:** 2026-12-13 to 2026-12-14 (1 day)
 **Changes:** 0
 
 
 ---
 
 ## Project: [openbmc/phosphor-debug-collector](https://gerrit.openbmc.org/q/project:openbmc/phosphor-debug-collector)
-**Period:** 2026-12-12 to 2026-12-13 (1 day)
-**Changes:** 0
+**Period:** 2026-12-13 to 2026-12-14 (1 day)
+**Changes:** 2
 
+
+## 🔍 Open MRs (2)
+
+### [dreport: prevent option and command injection via the elog path](https://gerrit.openbmc.org/c/96768)
+- **Change #:** 96768
+- **Author:** bvanassche
+- **Updated:** 2026-12-13 14:49:55.000000000
+
+### [bmc-dump: pass normalized paths from the core and ramoops managers](https://gerrit.openbmc.org/c/98281)
+- **Change #:** 98281
+- **Author:** bvanassche
+- **Updated:** 2026-12-13 14:29:03.000000000
 
 ---
 
 ## Project: [openbmc/phosphor-inventory-manager](https://gerrit.openbmc.org/q/project:openbmc/phosphor-inventory-manager)
-**Period:** 2026-12-12 to 2026-12-13 (1 day)
+**Period:** 2026-12-13 to 2026-12-14 (1 day)
 **Changes:** 0
 
 
 ---
 
 ## Project: [openbmc/phosphor-logging](https://gerrit.openbmc.org/q/project:openbmc/phosphor-logging)
-**Period:** 2026-12-12 to 2026-12-13 (1 day)
-**Changes:** 1
+**Period:** 2026-12-13 to 2026-12-14 (1 day)
+**Changes:** 0
 
-
-## ❌ Abandoned MRs (1)
-
-### [Add api report_metadata to report error end-to-end](https://gerrit.openbmc.org/c/71598)
-- **Change #:** 71598
-- **Author:** Jian Zhang
-- **Updated:** 2026-12-12 08:14:46.000000000
 
 ---
 
 ## Project: [openbmc/bmcweb](https://gerrit.openbmc.org/q/project:openbmc/bmcweb)
-**Period:** 2026-12-12 to 2026-12-13 (1 day)
-**Changes:** 5
+**Period:** 2026-12-13 to 2026-12-14 (1 day)
+**Changes:** 1
 
 
-## ✅ Merged MRs (1)
+## 🔍 Open MRs (1)
 
-### [SSL: Update ciphersuite to Mozilla v6.0 guidelines](https://gerrit.openbmc.org/c/96168)
-- **Change #:** 96168
-- **Author:** Mayank Metha
-- **Changes:** +18 / -23 lines
-- **Updated:** 2026-12-12 00:49:46.000000000
-
-## 🔍 Open MRs (2)
-
-### [parse_registries: Add Device message registry](https://gerrit.openbmc.org/c/96399)
-- **Change #:** 96399
-- **Author:** Eric Yang
-- **Updated:** 2026-12-12 09:03:29.000000000
-
-### [redfish_aggregator: Symmetric aggregation support](https://gerrit.openbmc.org/c/71685)
-- **Change #:** 71685
-- **Author:** Abhilash Raju
-- **Updated:** 2026-12-12 08:13:53.000000000
-
-## 🚧 Work In Progress (2)
-
-### [parse_registries: Add Platform message registry](https://gerrit.openbmc.org/c/98396)
-- **Change #:** 98396
-- **Author:** Eric Yang
-- **Updated:** 2026-12-12 13:30:37.000000000
-
-### [registries_test: Cover every message registry](https://gerrit.openbmc.org/c/98397)
-- **Change #:** 98397
-- **Author:** Eric Yang
-- **Updated:** 2026-12-12 13:13:09.000000000
+### [Add Attributes property under Bios routes](https://gerrit.openbmc.org/c/79698)
+- **Change #:** 79698
+- **Author:** Prithvi Pai
+- **Updated:** 2026-12-13 19:49:44.000000000
 
 ---
 
