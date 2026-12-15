@@ -1,14 +1,22 @@
 # 📧 Gerrit Activity Report by Owner
-**Generated:** 2026-12-14 00:23:45 UTC
+**Generated:** 2026-12-15 05:58:19 UTC
 **Owner:** ed@tanous.net
-**Changes:** 0
+**Changes:** 1
 
 ---
 
 ## Owner: ed@tanous.net
-**Period:** 2026-12-13 to 2026-12-14 (1 day)
-**Changes:** 0
+**Period:** 2026-12-14 to 2026-12-15 (1 day)
+**Changes:** 1
 
+
+## 🔍 Open MRs (1)
+
+### [Add ResolutionStep to schemas](https://gerrit.openbmc.org/c/78223)
+- **Change #:** 78223
+- **Author:** Ed Tanous
+- **Project:** openbmc/bmcweb
+- **Updated:** 2026-12-14 15:22:48.000000000
 
 ---
 
