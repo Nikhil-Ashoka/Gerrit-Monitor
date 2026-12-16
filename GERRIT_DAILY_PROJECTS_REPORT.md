@@ -1,7 +1,7 @@
 # 📊 Gerrit Activity Report
-**Generated:** 2026-12-16 04:00:52 UTC
+**Generated:** 2026-12-16 19:14:01 UTC
 **Projects:** openbmc/webui-vue, openbmc/phosphor-debug-collector, openbmc/phosphor-inventory-manager, openbmc/phosphor-logging, openbmc/bmcweb
-**Total Changes:** 45
+**Total Changes:** 61
 
 ---
 
@@ -12,15 +12,15 @@
 
 ## 🔍 Open MRs (4)
 
+### [Migrate factory reset to Vue Query and TypeScript](https://gerrit.openbmc.org/c/97704)
+- **Change #:** 97704
+- **Author:** Nishant Tiwari
+- **Updated:** 2026-12-16 08:28:03.000000000
+
 ### [Lock table columns](https://gerrit.openbmc.org/c/94432)
 - **Change #:** 94432
 - **Author:** Vedangi Mittal
 - **Updated:** 2026-12-15 18:00:37.000000000
-
-### [Migrate factory reset to Vue Query and TypeScript](https://gerrit.openbmc.org/c/97704)
-- **Change #:** 97704
-- **Author:** Nishant Tiwari
-- **Updated:** 2026-12-15 15:45:03.000000000
 
 ### [Dumps: Add delete all functionality](https://gerrit.openbmc.org/c/98477)
 - **Change #:** 98477
@@ -69,10 +69,16 @@
 
 ## Project: [openbmc/bmcweb](https://gerrit.openbmc.org/q/project:openbmc/bmcweb)
 **Period:** 2026-12-15 to 2026-12-16 (1 day)
-**Changes:** 39
+**Changes:** 55
 
 
-## ✅ Merged MRs (2)
+## ✅ Merged MRs (3)
+
+### [Redfish: Include Details in VirtualMedia 404s](https://gerrit.openbmc.org/c/95386)
+- **Change #:** 95386
+- **Author:** Joel Pullokaran Jesin
+- **Changes:** +1 / -2 lines
+- **Updated:** 2026-12-16 09:01:04.000000000
 
 ### [roles: add unit tests](https://gerrit.openbmc.org/c/98361)
 - **Change #:** 98361
@@ -86,17 +92,87 @@
 - **Changes:** +61 / -156 lines
 - **Updated:** 2026-12-15 02:47:57.000000000
 
-## 🔍 Open MRs (34)
+## 🔍 Open MRs (45)
 
-### [privileges: honor ConfigureSelfOnly](https://gerrit.openbmc.org/c/98493)
-- **Change #:** 98493
+### [http2: Optionally build without nghttp2](https://gerrit.openbmc.org/c/98536)
+- **Change #:** 98536
+- **Author:** Janet Adkins
+- **Updated:** 2026-12-16 18:42:02.000000000
+
+### [event: Bound queues and honor delivery policies](https://gerrit.openbmc.org/c/98532)
+- **Change #:** 98532
 - **Author:** Aditya Gupta
-- **Updated:** 2026-12-16 03:57:07.000000000
+- **Updated:** 2026-12-16 15:10:22.000000000
+
+### [Answer 405 before checking preconditions](https://gerrit.openbmc.org/c/98456)
+- **Change #:** 98456
+- **Author:** Berlay Chen
+- **Updated:** 2026-12-16 13:58:10.000000000
+
+### [network_protocol: answer a failed read with 500](https://gerrit.openbmc.org/c/97790)
+- **Change #:** 97790
+- **Author:** BillChanJabil
+- **Updated:** 2026-12-16 12:36:10.000000000
 
 ### [memory: fix AllowedMemoryModes type and mapping](https://gerrit.openbmc.org/c/98503)
 - **Change #:** 98503
 - **Author:** Larry Lin
-- **Updated:** 2026-12-16 03:18:03.000000000
+- **Updated:** 2026-12-16 12:21:06.000000000
+
+### [Filter IPv6StaticDefaultGateways by protocol](https://gerrit.openbmc.org/c/97917)
+- **Change #:** 97917
+- **Author:** Revathi Raja
+- **Updated:** 2026-12-16 12:06:38.000000000
+
+### [Reject 0.0.0.0 as IPv4 subnet mask](https://gerrit.openbmc.org/c/97868)
+- **Change #:** 97868
+- **Author:** Revathi Raja
+- **Updated:** 2026-12-16 12:03:36.000000000
+
+### [Narrow IPv4 gateway-clear to explicit DHCPv4 toggle](https://gerrit.openbmc.org/c/98526)
+- **Change #:** 98526
+- **Author:** Revathi Raja
+- **Updated:** 2026-12-16 10:37:45.000000000
+
+### [Preserve default gateway on no-op DHCP PATCH](https://gerrit.openbmc.org/c/98012)
+- **Change #:** 98012
+- **Author:** Revathi Raja
+- **Updated:** 2026-12-16 10:34:08.000000000
+
+### [managers: return 400 for an unknown TimeZoneName](https://gerrit.openbmc.org/c/98525)
+- **Change #:** 98525
+- **Author:** Larry Lin
+- **Updated:** 2026-12-16 09:38:05.000000000
+
+### [power_supply: Link power supplies and the chassis they power](https://gerrit.openbmc.org/c/98518)
+- **Change #:** 98518
+- **Author:** BillChanJabil
+- **Updated:** 2026-12-16 08:45:15.000000000
+
+### [power_supply: List power supplies by containing](https://gerrit.openbmc.org/c/98517)
+- **Change #:** 98517
+- **Author:** BillChanJabil
+- **Updated:** 2026-12-16 08:23:10.000000000
+
+### [Add BMC Time update log to the registry](https://gerrit.openbmc.org/c/98264)
+- **Change #:** 98264
+- **Author:** vidyamsx
+- **Updated:** 2026-12-16 06:11:39.000000000
+
+### [Redfish: select first valid processor model](https://gerrit.openbmc.org/c/98048)
+- **Change #:** 98048
+- **Author:** Jayaprakash Mutyala
+- **Updated:** 2026-12-16 06:05:12.000000000
+
+### [privileges: honor ConfigureSelfOnly](https://gerrit.openbmc.org/c/98493)
+- **Change #:** 98493
+- **Author:** Aditya Gupta
+- **Updated:** 2026-12-16 05:40:21.000000000
+
+### [Add Attributes property under Bios routes](https://gerrit.openbmc.org/c/79698)
+- **Change #:** 79698
+- **Author:** Prithvi Pai
+- **Updated:** 2026-12-16 05:19:20.000000000
 
 ### [storage: answer 404 for unknown chassis/controller](https://gerrit.openbmc.org/c/97786)
 - **Change #:** 97786
@@ -153,11 +229,6 @@
 - **Author:** Prithvi Pai
 - **Updated:** 2026-12-15 15:11:55.000000000
 
-### [Redfish: select first valid processor model](https://gerrit.openbmc.org/c/98048)
-- **Change #:** 98048
-- **Author:** Jayaprakash Mutyala
-- **Updated:** 2026-12-15 13:32:28.000000000
-
 ### [Add ResolutionStep to schemas](https://gerrit.openbmc.org/c/78223)
 - **Change #:** 78223
 - **Author:** Ed Tanous
@@ -197,11 +268,6 @@
 - **Change #:** 98422
 - **Author:** Berlay Chen
 - **Updated:** 2026-12-15 05:59:41.000000000
-
-### [Answer 405 before checking preconditions](https://gerrit.openbmc.org/c/98456)
-- **Change #:** 98456
-- **Author:** Berlay Chen
-- **Updated:** 2026-12-15 05:53:20.000000000
 
 ### [port: add SFP and link properties](https://gerrit.openbmc.org/c/96676)
 - **Change #:** 96676
@@ -253,12 +319,22 @@
 - **Author:** Eric Liu
 - **Updated:** 2026-12-15 01:28:32.000000000
 
-### [Add BMC Time update log to the registry](https://gerrit.openbmc.org/c/98264)
-- **Change #:** 98264
-- **Author:** vidyamsx
-- **Updated:** 2026-12-15 01:00:23.000000000
+## 🚧 Work In Progress (5)
 
-## 🚧 Work In Progress (2)
+### [power_subsystem: populate CapacityWatts from power supplies](https://gerrit.openbmc.org/c/97538)
+- **Change #:** 97538
+- **Author:** Jim Fang
+- **Updated:** 2026-12-16 17:32:04.000000000
+
+### [power_subsystem: populate Allocation from Power.Cap](https://gerrit.openbmc.org/c/98534)
+- **Change #:** 98534
+- **Author:** Jim Fang
+- **Updated:** 2026-12-16 17:30:44.000000000
+
+### [Omit Empty CableType](https://gerrit.openbmc.org/c/97809)
+- **Change #:** 97809
+- **Author:** Joel Pullokaran Jesin
+- **Updated:** 2026-12-16 06:26:06.000000000
 
 ### [port: support PATCH of Processor Port settings](https://gerrit.openbmc.org/c/96092)
 - **Change #:** 96092
@@ -270,7 +346,12 @@
 - **Author:** Ender
 - **Updated:** 2026-12-16 02:45:07.000000000
 
-## ❌ Abandoned MRs (1)
+## ❌ Abandoned MRs (2)
+
+### [power_subsystem: populate Allocation from Power.Cap](https://gerrit.openbmc.org/c/98331)
+- **Change #:** 98331
+- **Author:** Jim Fang
+- **Updated:** 2026-12-16 17:28:04.000000000
 
 ### [bmcweb: Populate PowerSupply resource under PowerSubsystem](https://gerrit.openbmc.org/c/98317)
 - **Change #:** 98317
