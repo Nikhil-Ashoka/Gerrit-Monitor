@@ -1,34 +1,22 @@
 # 📧 Gerrit Activity Report by Owner
-**Generated:** 2026-12-19 14:49:51 UTC
+**Generated:** 2026-12-20 14:59:28 UTC
 **Owner:** ed@tanous.net
-**Changes:** 3
+**Changes:** 1
 
 ---
 
 ## Owner: ed@tanous.net
-**Period:** 2026-12-18 to 2026-12-19 (1 day)
-**Changes:** 3
+**Period:** 2026-12-19 to 2026-12-20 (1 day)
+**Changes:** 1
 
 
-## ❌ Abandoned MRs (3)
+## ❌ Abandoned MRs (1)
 
 ### [RFC: Deprecate per-bmc model fan types](https://gerrit.openbmc.org/c/50430)
 - **Change #:** 50430
 - **Author:** Ed Tanous
 - **Project:** openbmc/dbus-sensors
 - **Updated:** 2026-12-19 08:18:39.000000000
-
-### [WIP: move thresholds into sensor](https://gerrit.openbmc.org/c/50565)
-- **Change #:** 50565
-- **Author:** Ed Tanous
-- **Project:** openbmc/dbus-sensors
-- **Updated:** 2026-12-18 08:18:00.000000000
-
-### [Nvme: Consistently use std::span<uint8_t>](https://gerrit.openbmc.org/c/50417)
-- **Change #:** 50417
-- **Author:** Ed Tanous
-- **Project:** openbmc/dbus-sensors
-- **Updated:** 2026-12-18 08:17:59.000000000
 
 ---
 
