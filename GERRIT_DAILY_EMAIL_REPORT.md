@@ -1,22 +1,14 @@
 # 📧 Gerrit Activity Report by Owner
-**Generated:** 2026-12-20 14:59:28 UTC
+**Generated:** 2026-12-21 18:30:16 UTC
 **Owner:** ed@tanous.net
-**Changes:** 1
+**Changes:** 0
 
 ---
 
 ## Owner: ed@tanous.net
-**Period:** 2026-12-19 to 2026-12-20 (1 day)
-**Changes:** 1
+**Period:** 2026-12-20 to 2026-12-21 (1 day)
+**Changes:** 0
 
-
-## ❌ Abandoned MRs (1)
-
-### [RFC: Deprecate per-bmc model fan types](https://gerrit.openbmc.org/c/50430)
-- **Change #:** 50430
-- **Author:** Ed Tanous
-- **Project:** openbmc/dbus-sensors
-- **Updated:** 2026-12-19 08:18:39.000000000
 
 ---
 
