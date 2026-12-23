@@ -1,13 +1,13 @@
 # 📊 Gerrit Activity Report
-**Generated:** 2026-12-22 16:24:40 UTC
+**Generated:** 2026-12-23 16:12:12 UTC
 **Projects:** openbmc/webui-vue, openbmc/phosphor-debug-collector, openbmc/phosphor-inventory-manager, openbmc/phosphor-logging, openbmc/bmcweb
-**Total Changes:** 56
+**Total Changes:** 45
 
 ---
 
 ## Project: [openbmc/webui-vue](https://gerrit.openbmc.org/q/project:openbmc/webui-vue)
-**Period:** 2026-12-21 to 2026-12-22 (1 day)
-**Changes:** 5
+**Period:** 2026-12-22 to 2026-12-23 (1 day)
+**Changes:** 6
 
 
 ## ✅ Merged MRs (1)
@@ -18,12 +18,17 @@
 - **Changes:** +1193 / -205 lines
 - **Updated:** 2026-12-22 07:31:37.000000000
 
-## 🔍 Open MRs (4)
+## 🔍 Open MRs (5)
 
 ### [Dumps: Add delete all functionality](https://gerrit.openbmc.org/c/98477)
 - **Change #:** 98477
 - **Author:** Vedangi Mittal
-- **Updated:** 2026-12-22 10:12:55.000000000
+- **Updated:** 2026-12-23 06:31:17.000000000
+
+### [Lock table columns](https://gerrit.openbmc.org/c/94432)
+- **Change #:** 94432
+- **Author:** Vedangi Mittal
+- **Updated:** 2026-12-22 19:14:24.000000000
 
 ### [Network: Show duplex mode on interface page](https://gerrit.openbmc.org/c/94781)
 - **Change #:** 94781
@@ -43,11 +48,16 @@
 ---
 
 ## Project: [openbmc/phosphor-debug-collector](https://gerrit.openbmc.org/q/project:openbmc/phosphor-debug-collector)
-**Period:** 2026-12-21 to 2026-12-22 (1 day)
-**Changes:** 14
+**Period:** 2026-12-22 to 2026-12-23 (1 day)
+**Changes:** 3
 
 
-## 🔍 Open MRs (14)
+## 🔍 Open MRs (3)
+
+### [faultlog: Implement SEL commit and gather dump file](https://gerrit.openbmc.org/c/97399)
+- **Change #:** 97399
+- **Author:** LeoYangQuanta
+- **Updated:** 2026-12-23 01:06:56.000000000
 
 ### [bmc-dump: Restrict the core and ramoops dump paths](https://gerrit.openbmc.org/c/96770)
 - **Change #:** 96770
@@ -59,86 +69,31 @@
 - **Author:** bvanassche
 - **Updated:** 2026-12-22 14:38:07.000000000
 
-### [bmc-dump: Create entry before spawning dreport](https://gerrit.openbmc.org/c/98710)
-- **Change #:** 98710
-- **Author:** bvanassche
-- **Updated:** 2026-12-21 16:45:29.000000000
-
-### [bmc-dump: Validate FilePath in CreateDump](https://gerrit.openbmc.org/c/96769)
-- **Change #:** 96769
-- **Author:** bvanassche
-- **Updated:** 2026-12-21 16:44:54.000000000
-
-### [bmc-dump: Kill child when monitor creation fails](https://gerrit.openbmc.org/c/98705)
-- **Change #:** 98705
-- **Author:** bvanassche
-- **Updated:** 2026-12-21 16:44:52.000000000
-
-### [dreport: Prevent injection via the core file path](https://gerrit.openbmc.org/c/98216)
-- **Change #:** 98216
-- **Author:** bvanassche
-- **Updated:** 2026-12-21 16:44:52.000000000
-
-### [dreport: Fix paths in copy helpers and ramoops](https://gerrit.openbmc.org/c/98711)
-- **Change #:** 98711
-- **Author:** bvanassche
-- **Updated:** 2026-12-21 16:44:46.000000000
-
-### [dreport: Load dreport.conf from DREPORT_SOURCE](https://gerrit.openbmc.org/c/98712)
-- **Change #:** 98712
-- **Author:** bvanassche
-- **Updated:** 2026-12-21 16:43:49.000000000
-
-### [bmc-dump: Avoid uncaught dump parsing errors](https://gerrit.openbmc.org/c/98709)
-- **Change #:** 98709
-- **Author:** bvanassche
-- **Updated:** 2026-12-21 16:42:45.000000000
-
-### [bmc-dump: Avoid throws in getDirectorySize](https://gerrit.openbmc.org/c/98708)
-- **Change #:** 98708
-- **Author:** bvanassche
-- **Updated:** 2026-12-21 16:42:31.000000000
-
-### [bmc-dump: Normalize core and ramoops paths](https://gerrit.openbmc.org/c/98281)
-- **Change #:** 98281
-- **Author:** bvanassche
-- **Updated:** 2026-12-21 16:41:49.000000000
-
-### [bmc-dump: Fail dump entry on dreport error](https://gerrit.openbmc.org/c/98413)
-- **Change #:** 98413
-- **Author:** bvanassche
-- **Updated:** 2026-12-21 16:41:05.000000000
-
-### [bmc-dump: Catch InvalidArgument in elog watcher](https://gerrit.openbmc.org/c/98150)
-- **Change #:** 98150
-- **Author:** bvanassche
-- **Updated:** 2026-12-21 15:46:21.000000000
-
-### [Retain sd_event reference in dump managers](https://gerrit.openbmc.org/c/98704)
-- **Change #:** 98704
-- **Author:** bvanassche
-- **Updated:** 2026-12-21 15:44:56.000000000
-
 ---
 
 ## Project: [openbmc/phosphor-inventory-manager](https://gerrit.openbmc.org/q/project:openbmc/phosphor-inventory-manager)
-**Period:** 2026-12-21 to 2026-12-22 (1 day)
+**Period:** 2026-12-22 to 2026-12-23 (1 day)
 **Changes:** 0
 
 
 ---
 
 ## Project: [openbmc/phosphor-logging](https://gerrit.openbmc.org/q/project:openbmc/phosphor-logging)
-**Period:** 2026-12-21 to 2026-12-22 (1 day)
-**Changes:** 4
+**Period:** 2026-12-22 to 2026-12-23 (1 day)
+**Changes:** 6
 
 
-## 🔍 Open MRs (4)
+## 🔍 Open MRs (5)
 
 ### [logging: Fall back to Cereal on JSON open failure](https://gerrit.openbmc.org/c/98757)
 - **Change #:** 98757
 - **Author:** Jacky Huang
-- **Updated:** 2026-12-22 12:18:16.000000000
+- **Updated:** 2026-12-23 06:19:44.000000000
+
+### [lg2: use ADL to_string for sdbusplus enums](https://gerrit.openbmc.org/c/98773)
+- **Change #:** 98773
+- **Author:** Patrick Williams
+- **Updated:** 2026-12-23 06:02:42.000000000
 
 ### [meson: reformat with meson formatter](https://gerrit.openbmc.org/c/98749)
 - **Change #:** 98749
@@ -155,14 +110,100 @@
 - **Author:** Jacky Huang
 - **Updated:** 2026-12-22 07:01:19.000000000
 
+## 🚧 Work In Progress (1)
+
+### [lg2: short-circuit suppressed log calls early](https://gerrit.openbmc.org/c/98801)
+- **Change #:** 98801
+- **Author:** LeoWu-wiwynn
+- **Updated:** 2026-12-23 04:44:07.000000000
+
 ---
 
 ## Project: [openbmc/bmcweb](https://gerrit.openbmc.org/q/project:openbmc/bmcweb)
-**Period:** 2026-12-21 to 2026-12-22 (1 day)
-**Changes:** 33
+**Period:** 2026-12-22 to 2026-12-23 (1 day)
+**Changes:** 30
 
 
-## 🔍 Open MRs (27)
+## ✅ Merged MRs (2)
+
+### [meson: reformat with meson formatter](https://gerrit.openbmc.org/c/98742)
+- **Change #:** 98742
+- **Author:** Patrick Williams
+- **Changes:** +7 / -2 lines
+- **Updated:** 2026-12-22 20:04:53.000000000
+
+### [trigger: add empty input unit tests](https://gerrit.openbmc.org/c/98345)
+- **Change #:** 98345
+- **Author:** Eric Liu
+- **Changes:** +21 / -0 lines
+- **Updated:** 2026-12-22 17:33:45.000000000
+
+## 🔍 Open MRs (23)
+
+### [Omit Empty CableType](https://gerrit.openbmc.org/c/97809)
+- **Change #:** 97809
+- **Author:** Joel Pullokaran Jesin
+- **Updated:** 2026-12-23 15:01:47.000000000
+
+### [account_service: Return error body for HostConsole](https://gerrit.openbmc.org/c/98811)
+- **Change #:** 98811
+- **Author:** shivrajnt
+- **Updated:** 2026-12-23 13:08:35.000000000
+
+### [http: return empty 400 for invalid request target early](https://gerrit.openbmc.org/c/98587)
+- **Change #:** 98587
+- **Author:** Chandra Harkude
+- **Updated:** 2026-12-23 12:08:34.000000000
+
+### [registries_test: Cover every message registry](https://gerrit.openbmc.org/c/98397)
+- **Change #:** 98397
+- **Author:** Eric Yang
+- **Updated:** 2026-12-23 11:46:03.000000000
+
+### [managers: return 400 for an unknown TimeZoneName](https://gerrit.openbmc.org/c/98525)
+- **Change #:** 98525
+- **Author:** Larry Lin
+- **Updated:** 2026-12-23 09:46:13.000000000
+
+### [Reject writes with a matching If-None-Match](https://gerrit.openbmc.org/c/98422)
+- **Change #:** 98422
+- **Author:** Berlay Chen
+- **Updated:** 2026-12-23 09:42:26.000000000
+
+### [storage: Use contained_by association for Drive chassis link](https://gerrit.openbmc.org/c/95055)
+- **Change #:** 95055
+- **Author:** Zane Li
+- **Updated:** 2026-12-23 09:13:30.000000000
+
+### [storage: answer 404 for unknown chassis/controller](https://gerrit.openbmc.org/c/97786)
+- **Change #:** 97786
+- **Author:** BillChanJabil
+- **Updated:** 2026-12-23 08:23:30.000000000
+
+### [certificate_service: Keep last CA in lockdown](https://gerrit.openbmc.org/c/98732)
+- **Change #:** 98732
+- **Author:** Chandra Harkude
+- **Updated:** 2026-12-23 08:12:36.000000000
+
+### [Answer 405 before checking preconditions](https://gerrit.openbmc.org/c/98456)
+- **Change #:** 98456
+- **Author:** Berlay Chen
+- **Updated:** 2026-12-23 07:42:43.000000000
+
+### [Revoke sessions after password change](https://gerrit.openbmc.org/c/97742)
+- **Change #:** 97742
+- **Author:** Joel Pullokaran Jesin
+- **Updated:** 2026-12-23 06:36:16.000000000
+
+### [registries: Add HpmNotSupported to registry](https://gerrit.openbmc.org/c/98706)
+- **Change #:** 98706
+- **Author:** vidyamsx
+- **Updated:** 2026-12-23 02:46:39.000000000
+
+### [Ethernet: Limit FQDN domain labels to 63 octets](https://gerrit.openbmc.org/c/97738)
+- **Change #:** 97738
+- **Author:** rashidmp
+- **Updated:** 2026-12-22 17:55:51.000000000
 
 ### [Storage Drives Collection fix for the chassis](https://gerrit.openbmc.org/c/93422)
 - **Change #:** 93422
@@ -178,21 +219,6 @@
 - **Change #:** 93414
 - **Author:** bencenagy-9esec
 - **Updated:** 2026-12-22 11:51:45.000000000
-
-### [meson: reformat with meson formatter](https://gerrit.openbmc.org/c/98742)
-- **Change #:** 98742
-- **Author:** Patrick Williams
-- **Updated:** 2026-12-22 10:31:41.000000000
-
-### [Omit Empty CableType](https://gerrit.openbmc.org/c/97809)
-- **Change #:** 97809
-- **Author:** Joel Pullokaran Jesin
-- **Updated:** 2026-12-22 10:15:02.000000000
-
-### [storage: answer 404 for unknown chassis/controller](https://gerrit.openbmc.org/c/97786)
-- **Change #:** 97786
-- **Author:** BillChanJabil
-- **Updated:** 2026-12-22 10:06:28.000000000
 
 ### [sensors: error only for unknown chassis or sensor](https://gerrit.openbmc.org/c/97787)
 - **Change #:** 97787
@@ -219,16 +245,6 @@
 - **Author:** BillChanJabil
 - **Updated:** 2026-12-22 08:40:05.000000000
 
-### [certificate_service: Keep last CA in lockdown](https://gerrit.openbmc.org/c/98732)
-- **Change #:** 98732
-- **Author:** Chandra Harkude
-- **Updated:** 2026-12-22 07:52:05.000000000
-
-### [managers: return 400 for an unknown TimeZoneName](https://gerrit.openbmc.org/c/98525)
-- **Change #:** 98525
-- **Author:** Larry Lin
-- **Updated:** 2026-12-22 07:19:28.000000000
-
 ### [power_supply: Link power supplies and the chassis they power](https://gerrit.openbmc.org/c/98518)
 - **Change #:** 98518
 - **Author:** BillChanJabil
@@ -239,99 +255,34 @@
 - **Author:** Larry Lin
 - **Updated:** 2026-12-22 05:36:14.000000000
 
-### [registries: Add HpmNotSupported to registry](https://gerrit.openbmc.org/c/98706)
-- **Change #:** 98706
-- **Author:** vidyamsx
-- **Updated:** 2026-12-22 02:48:12.000000000
-
-### [ethernet: preserve DHCPv4 gateway on static IP PATCH](https://gerrit.openbmc.org/c/98626)
-- **Change #:** 98626
-- **Author:** Lucio Chen
-- **Updated:** 2026-12-21 10:05:03.000000000
-
-### [bmcweb: add sensor metrics to Processor EnvMetrics](https://gerrit.openbmc.org/c/89152)
-- **Change #:** 89152
-- **Author:** JY-Voon
-- **Updated:** 2026-12-21 08:55:08.000000000
-
-### [bmcweb: add unit tests for Processor EnvMetrics sensor handlers](https://gerrit.openbmc.org/c/92095)
-- **Change #:** 92095
-- **Author:** JY-Voon
-- **Updated:** 2026-12-21 08:54:44.000000000
-
-### [bmcweb: add Processor Links/Memory](https://gerrit.openbmc.org/c/89120)
-- **Change #:** 89120
-- **Author:** JY-Voon
-- **Updated:** 2026-12-21 08:48:12.000000000
-
-### [port: add PCIe link errors and inbound TLPs](https://gerrit.openbmc.org/c/98131)
-- **Change #:** 98131
-- **Author:** Ender
-- **Updated:** 2026-12-21 08:20:57.000000000
-
-### [port: add PCIeMetrics to switch port metrics](https://gerrit.openbmc.org/c/97513)
-- **Change #:** 97513
-- **Author:** Ender
-- **Updated:** 2026-12-21 08:20:51.000000000
-
-### [power_subsystem: populate CapacityWatts from power supplies](https://gerrit.openbmc.org/c/97538)
-- **Change #:** 97538
-- **Author:** Jim Fang
-- **Updated:** 2026-12-21 07:58:04.000000000
-
-### [power: Move getPowerCapObject to utility file](https://gerrit.openbmc.org/c/98434)
-- **Change #:** 98434
-- **Author:** Janet Adkins
-- **Updated:** 2026-12-21 07:10:37.000000000
-
-### [leak_detection: add LeakDetection and detectors](https://gerrit.openbmc.org/c/94207)
-- **Change #:** 94207
-- **Author:** Eric Liu
-- **Updated:** 2026-12-21 06:28:12.000000000
-
-### [test: cover leak detection handlers](https://gerrit.openbmc.org/c/94266)
-- **Change #:** 94266
-- **Author:** Eric Liu
-- **Updated:** 2026-12-21 06:27:44.000000000
-
-### [sensors: fill expanded sensors from all interfaces](https://gerrit.openbmc.org/c/98277)
-- **Change #:** 98277
-- **Author:** aasaitha0219
-- **Updated:** 2026-12-21 03:54:09.000000000
-
 ## 🚧 Work In Progress (4)
+
+### [NetworkAdapter: Return 404 for bad chassis](https://gerrit.openbmc.org/c/94630)
+- **Change #:** 94630
+- **Author:** Joel Pullokaran Jesin
+- **Updated:** 2026-12-23 14:27:51.000000000
+
+### [eventlog: delegate guarded $skip and $top queries](https://gerrit.openbmc.org/c/98799)
+- **Change #:** 98799
+- **Author:** LeoWu-wiwynn
+- **Updated:** 2026-12-23 05:53:20.000000000
+
+### [eventlog: avoid copying entries and sort by id](https://gerrit.openbmc.org/c/98798)
+- **Change #:** 98798
+- **Author:** LeoWu-wiwynn
+- **Updated:** 2026-12-23 05:32:12.000000000
 
 ### [storage drives for computer system](https://gerrit.openbmc.org/c/98707)
 - **Change #:** 98707
 - **Author:** bencenagy-9esec
-- **Updated:** 2026-12-22 11:57:05.000000000
+- **Updated:** 2026-12-22 20:10:46.000000000
 
-### [Extract fan redundancy callbacks](https://gerrit.openbmc.org/c/98702)
-- **Change #:** 98702
-- **Author:** Joel Pullokaran Jesin
-- **Updated:** 2026-12-21 13:35:14.000000000
-
-### [redfish: Expose count metrics in chassis Sensors](https://gerrit.openbmc.org/c/98089)
-- **Change #:** 98089
-- **Author:** meghan1006
-- **Updated:** 2026-12-21 08:05:42.000000000
-
-### [ethernet: add DHCPv4 UseGateway support](https://gerrit.openbmc.org/c/98691)
-- **Change #:** 98691
-- **Author:** Chandra Harkude
-- **Updated:** 2026-12-21 05:47:37.000000000
-
-## ❌ Abandoned MRs (2)
+## ❌ Abandoned MRs (1)
 
 ### [Validate aggregation credentials per field](https://gerrit.openbmc.org/c/93930)
 - **Change #:** 93930
 - **Author:** BillChanJabil
 - **Updated:** 2026-12-22 08:45:33.000000000
-
-### [registries: Add HpmNotSupported to registry](https://gerrit.openbmc.org/c/98692)
-- **Change #:** 98692
-- **Author:** vidyamsx
-- **Updated:** 2026-12-21 16:23:13.000000000
 
 ---
 
