@@ -1,42 +1,14 @@
 # 📧 Gerrit Activity Report by Owner
-**Generated:** 2026-12-21 18:28:59 UTC
+**Generated:** 2026-12-28 19:38:56 UTC
 **Owner:** ed@tanous.net
-**Changes:** 4
+**Changes:** 0
 
 ---
 
 ## Owner: ed@tanous.net
-**Period:** 2026-12-14 to 2026-12-21 (7 days)
-**Changes:** 4
+**Period:** 2026-12-21 to 2026-12-28 (7 days)
+**Changes:** 0
 
-
-## 🔍 Open MRs (1)
-
-### [Add ResolutionStep to schemas](https://gerrit.openbmc.org/c/78223)
-- **Change #:** 78223
-- **Author:** Ed Tanous
-- **Project:** openbmc/bmcweb
-- **Updated:** 2026-12-15 13:08:14.000000000
-
-## ❌ Abandoned MRs (3)
-
-### [RFC: Deprecate per-bmc model fan types](https://gerrit.openbmc.org/c/50430)
-- **Change #:** 50430
-- **Author:** Ed Tanous
-- **Project:** openbmc/dbus-sensors
-- **Updated:** 2026-12-19 08:18:39.000000000
-
-### [WIP: move thresholds into sensor](https://gerrit.openbmc.org/c/50565)
-- **Change #:** 50565
-- **Author:** Ed Tanous
-- **Project:** openbmc/dbus-sensors
-- **Updated:** 2026-12-18 08:18:00.000000000
-
-### [Nvme: Consistently use std::span<uint8_t>](https://gerrit.openbmc.org/c/50417)
-- **Change #:** 50417
-- **Author:** Ed Tanous
-- **Project:** openbmc/dbus-sensors
-- **Updated:** 2026-12-18 08:17:59.000000000
 
 ---
 
