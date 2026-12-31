@@ -1,12 +1,12 @@
 # 📊 Gerrit Activity Report
-**Generated:** 2026-12-30 20:23:42 UTC
+**Generated:** 2026-12-31 16:55:23 UTC
 **Projects:** openbmc/webui-vue, openbmc/phosphor-debug-collector, openbmc/phosphor-inventory-manager, openbmc/phosphor-logging, openbmc/bmcweb
-**Total Changes:** 34
+**Total Changes:** 28
 
 ---
 
 ## Project: [openbmc/webui-vue](https://gerrit.openbmc.org/q/project:openbmc/webui-vue)
-**Period:** 2026-12-29 to 2026-12-30 (1 day)
+**Period:** 2026-12-30 to 2026-12-31 (1 day)
 **Changes:** 1
 
 
@@ -20,46 +20,56 @@
 ---
 
 ## Project: [openbmc/phosphor-debug-collector](https://gerrit.openbmc.org/q/project:openbmc/phosphor-debug-collector)
-**Period:** 2026-12-29 to 2026-12-30 (1 day)
+**Period:** 2026-12-30 to 2026-12-31 (1 day)
 **Changes:** 0
 
 
 ---
 
 ## Project: [openbmc/phosphor-inventory-manager](https://gerrit.openbmc.org/q/project:openbmc/phosphor-inventory-manager)
-**Period:** 2026-12-29 to 2026-12-30 (1 day)
+**Period:** 2026-12-30 to 2026-12-31 (1 day)
 **Changes:** 0
 
 
 ---
 
 ## Project: [openbmc/phosphor-logging](https://gerrit.openbmc.org/q/project:openbmc/phosphor-logging)
-**Period:** 2026-12-29 to 2026-12-30 (1 day)
-**Changes:** 2
+**Period:** 2026-12-30 to 2026-12-31 (1 day)
+**Changes:** 0
 
-
-## 🔍 Open MRs (1)
-
-### [log_manager: set Entry FilePath to JSON path on create](https://gerrit.openbmc.org/c/98946)
-- **Change #:** 98946
-- **Author:** willtsai-qt
-- **Updated:** 2026-12-29 10:18:49.000000000
-
-## 🚧 Work In Progress (1)
-
-### [lg2: short-circuit suppressed log calls early](https://gerrit.openbmc.org/c/98801)
-- **Change #:** 98801
-- **Author:** LeoWu-wiwynn
-- **Updated:** 2026-12-29 07:36:10.000000000
 
 ---
 
 ## Project: [openbmc/bmcweb](https://gerrit.openbmc.org/q/project:openbmc/bmcweb)
-**Period:** 2026-12-29 to 2026-12-30 (1 day)
-**Changes:** 31
+**Period:** 2026-12-30 to 2026-12-31 (1 day)
+**Changes:** 27
 
 
-## ✅ Merged MRs (4)
+## ✅ Merged MRs (7)
+
+### [account_service: Return error body for HostConsole](https://gerrit.openbmc.org/c/98811)
+- **Change #:** 98811
+- **Author:** shivrajnt
+- **Changes:** +25 / -1 lines
+- **Updated:** 2026-12-31 12:20:27.000000000
+
+### [redfish: Refactor MetricReport lambdas](https://gerrit.openbmc.org/c/95580)
+- **Change #:** 95580
+- **Author:** Palaniappan Arunachalam
+- **Changes:** +83 / -72 lines
+- **Updated:** 2026-12-31 12:19:14.000000000
+
+### [Add null and empty guards before dereference](https://gerrit.openbmc.org/c/96275)
+- **Change #:** 96275
+- **Author:** Ishita Agarwal
+- **Changes:** +12 / -5 lines
+- **Updated:** 2026-12-31 11:09:53.000000000
+
+### [Fix SetPointOffset translation for PATCH path](https://gerrit.openbmc.org/c/94846)
+- **Change #:** 94846
+- **Author:** shivrajnt
+- **Changes:** +68 / -3 lines
+- **Updated:** 2026-12-31 11:04:07.000000000
 
 ### [log_services: add unit tests](https://gerrit.openbmc.org/c/98369)
 - **Change #:** 98369
@@ -79,13 +89,27 @@
 - **Changes:** +170 / -0 lines
 - **Updated:** 2026-12-30 04:32:44.000000000
 
-### [memory: fix AllowedMemoryModes type and mapping](https://gerrit.openbmc.org/c/98503)
-- **Change #:** 98503
-- **Author:** Larry Lin
-- **Changes:** +47 / -8 lines
-- **Updated:** 2026-12-29 02:56:52.000000000
+## 🔍 Open MRs (11)
 
-## 🔍 Open MRs (15)
+### [telemetry: reject metric URIs with empty segments](https://gerrit.openbmc.org/c/95838)
+- **Change #:** 95838
+- **Author:** Eric Liu
+- **Updated:** 2026-12-31 16:32:52.000000000
+
+### [http: return empty 400 for invalid request target early](https://gerrit.openbmc.org/c/98587)
+- **Change #:** 98587
+- **Author:** Chandra Harkude
+- **Updated:** 2026-12-31 16:20:48.000000000
+
+### [openbmc: Resolve fan controllers and zone owners](https://gerrit.openbmc.org/c/98653)
+- **Change #:** 98653
+- **Author:** Eric Yang
+- **Updated:** 2026-12-31 13:26:02.000000000
+
+### [Answer 405 before checking preconditions](https://gerrit.openbmc.org/c/98456)
+- **Change #:** 98456
+- **Author:** Berlay Chen
+- **Updated:** 2026-12-31 12:45:27.000000000
 
 ### [Storage Drives Collection fix for the chassis](https://gerrit.openbmc.org/c/93422)
 - **Change #:** 93422
@@ -122,104 +146,49 @@
 - **Author:** Zane Li
 - **Updated:** 2026-12-30 00:12:10.000000000
 
-### [redfish: Add SNMP subscription callback unit tests](https://gerrit.openbmc.org/c/95793)
-- **Change #:** 95793
-- **Author:** shivrajnt
-- **Updated:** 2026-12-29 16:36:00.000000000
+## 🚧 Work In Progress (6)
 
-### [eventlog: return InternalError on DBus failures](https://gerrit.openbmc.org/c/98269)
-- **Change #:** 98269
-- **Author:** shivrajnt
-- **Updated:** 2026-12-29 16:11:37.000000000
+### [openbmc: Use declared types for fan data](https://gerrit.openbmc.org/c/99003)
+- **Change #:** 99003
+- **Author:** Eric Yang
+- **Updated:** 2026-12-31 14:50:00.000000000
 
-### [component_integrity: use a Task for measurements](https://gerrit.openbmc.org/c/95995)
-- **Change #:** 95995
-- **Author:** Ankita Gawade
-- **Updated:** 2026-12-29 14:17:09.000000000
+### [openbmc: Resolve fan zone chassis before writes](https://gerrit.openbmc.org/c/98953)
+- **Change #:** 98953
+- **Author:** Eric Yang
+- **Updated:** 2026-12-31 12:48:44.000000000
 
-### [memory: add unit tests for Memory links handlers](https://gerrit.openbmc.org/c/93084)
-- **Change #:** 93084
-- **Author:** Ender
-- **Updated:** 2026-12-29 09:03:52.000000000
+### [openbmc: Check fan zone fail-safe percentages](https://gerrit.openbmc.org/c/98943)
+- **Change #:** 98943
+- **Author:** Eric Yang
+- **Updated:** 2026-12-31 12:48:10.000000000
 
-### [memory: add Chassis link](https://gerrit.openbmc.org/c/93075)
-- **Change #:** 93075
-- **Author:** Ender
-- **Updated:** 2026-12-29 06:48:54.000000000
+### [openbmc: Check required fields for new fan objects](https://gerrit.openbmc.org/c/98654)
+- **Change #:** 98654
+- **Author:** Eric Yang
+- **Updated:** 2026-12-31 12:26:09.000000000
 
-### [Answer 405 before checking preconditions](https://gerrit.openbmc.org/c/98456)
-- **Change #:** 98456
-- **Author:** Berlay Chen
-- **Updated:** 2026-12-29 03:09:31.000000000
-
-### [bmcweb: map Degraded to Processor Status State](https://gerrit.openbmc.org/c/94396)
-- **Change #:** 94396
-- **Author:** JY-Voon
-- **Updated:** 2026-12-29 03:01:23.000000000
-
-### [bmcweb: use Item.PCIeFunction for PCIeFunction GET](https://gerrit.openbmc.org/c/92323)
-- **Change #:** 92323
-- **Author:** Ender
-- **Updated:** 2026-12-29 01:39:55.000000000
-
-## 🚧 Work In Progress (11)
+### [[WIP] storage drives collection for computer system](https://gerrit.openbmc.org/c/98827)
+- **Change #:** 98827
+- **Author:** bencenagy-9esec
+- **Updated:** 2026-12-30 20:25:21.000000000
 
 ### [[WIP] storage drives for computer system](https://gerrit.openbmc.org/c/98707)
 - **Change #:** 98707
 - **Author:** bencenagy-9esec
 - **Updated:** 2026-12-30 20:09:15.000000000
 
-### [[WIP] storage drives collection for computer system](https://gerrit.openbmc.org/c/98827)
-- **Change #:** 98827
-- **Author:** bencenagy-9esec
-- **Updated:** 2026-12-30 19:46:22.000000000
+## ❌ Abandoned MRs (3)
 
-### [openbmc: Check fan zone fail-safe percentages](https://gerrit.openbmc.org/c/98943)
-- **Change #:** 98943
-- **Author:** Eric Yang
-- **Updated:** 2026-12-30 10:49:49.000000000
+### [eventlog: return InternalError on DBus failures](https://gerrit.openbmc.org/c/98269)
+- **Change #:** 98269
+- **Author:** shivrajnt
+- **Updated:** 2026-12-31 10:10:56.000000000
 
-### [openbmc: Resolve fan zone chassis before writes](https://gerrit.openbmc.org/c/98953)
-- **Change #:** 98953
-- **Author:** Eric Yang
-- **Updated:** 2026-12-30 10:49:41.000000000
-
-### [openbmc: Check fan creation fields before writes](https://gerrit.openbmc.org/c/98654)
-- **Change #:** 98654
-- **Author:** Eric Yang
-- **Updated:** 2026-12-30 10:49:31.000000000
-
-### [openbmc: Resolve fan PATCH targets before writes](https://gerrit.openbmc.org/c/98653)
-- **Change #:** 98653
-- **Author:** Eric Yang
-- **Updated:** 2026-12-30 10:49:22.000000000
-
-### [eventlog: delegate guarded $skip and $top queries](https://gerrit.openbmc.org/c/98799)
-- **Change #:** 98799
-- **Author:** LeoWu-wiwynn
-- **Updated:** 2026-12-29 08:06:26.000000000
-
-### [redfish-aggregator: preserve encoded query string](https://gerrit.openbmc.org/c/98912)
-- **Change #:** 98912
-- **Author:** LeoWu-wiwynn
-- **Updated:** 2026-12-29 08:05:51.000000000
-
-### [eventlog: avoid copying entries and sort by id](https://gerrit.openbmc.org/c/98798)
-- **Change #:** 98798
-- **Author:** LeoWu-wiwynn
-- **Updated:** 2026-12-29 07:44:12.000000000
-
-### [memory: add unit tests for the Processors link](https://gerrit.openbmc.org/c/97624)
-- **Change #:** 97624
-- **Author:** Ender
-- **Updated:** 2026-12-29 06:53:12.000000000
-
-### [memory: add Processors link](https://gerrit.openbmc.org/c/97623)
-- **Change #:** 97623
-- **Author:** Ender
-- **Updated:** 2026-12-29 06:52:07.000000000
-
-## ❌ Abandoned MRs (1)
+### [eventlog: Return InternalError on D-Bus failure](https://gerrit.openbmc.org/c/97743)
+- **Change #:** 97743
+- **Author:** shivrajnt
+- **Updated:** 2026-12-31 10:09:44.000000000
 
 ### [registries: Add HpmNotSupported to registry](https://gerrit.openbmc.org/c/98706)
 - **Change #:** 98706
