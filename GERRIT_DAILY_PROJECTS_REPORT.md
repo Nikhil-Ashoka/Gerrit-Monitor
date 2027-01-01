@@ -1,51 +1,44 @@
 # 📊 Gerrit Activity Report
-**Generated:** 2026-12-31 16:55:23 UTC
+**Generated:** 2027-01-01 17:01:24 UTC
 **Projects:** openbmc/webui-vue, openbmc/phosphor-debug-collector, openbmc/phosphor-inventory-manager, openbmc/phosphor-logging, openbmc/bmcweb
-**Total Changes:** 28
+**Total Changes:** 18
 
 ---
 
 ## Project: [openbmc/webui-vue](https://gerrit.openbmc.org/q/project:openbmc/webui-vue)
-**Period:** 2026-12-30 to 2026-12-31 (1 day)
-**Changes:** 1
+**Period:** 2026-12-31 to 2027-01-01 (1 day)
+**Changes:** 0
 
-
-## 🔍 Open MRs (1)
-
-### [webui-vue: Fix EventLog attachment download](https://gerrit.openbmc.org/c/97112)
-- **Change #:** 97112
-- **Author:** meghan1006
-- **Updated:** 2026-12-30 07:20:26.000000000
 
 ---
 
 ## Project: [openbmc/phosphor-debug-collector](https://gerrit.openbmc.org/q/project:openbmc/phosphor-debug-collector)
-**Period:** 2026-12-30 to 2026-12-31 (1 day)
+**Period:** 2026-12-31 to 2027-01-01 (1 day)
 **Changes:** 0
 
 
 ---
 
 ## Project: [openbmc/phosphor-inventory-manager](https://gerrit.openbmc.org/q/project:openbmc/phosphor-inventory-manager)
-**Period:** 2026-12-30 to 2026-12-31 (1 day)
+**Period:** 2026-12-31 to 2027-01-01 (1 day)
 **Changes:** 0
 
 
 ---
 
 ## Project: [openbmc/phosphor-logging](https://gerrit.openbmc.org/q/project:openbmc/phosphor-logging)
-**Period:** 2026-12-30 to 2026-12-31 (1 day)
+**Period:** 2026-12-31 to 2027-01-01 (1 day)
 **Changes:** 0
 
 
 ---
 
 ## Project: [openbmc/bmcweb](https://gerrit.openbmc.org/q/project:openbmc/bmcweb)
-**Period:** 2026-12-30 to 2026-12-31 (1 day)
-**Changes:** 27
+**Period:** 2026-12-31 to 2027-01-01 (1 day)
+**Changes:** 18
 
 
-## ✅ Merged MRs (7)
+## ✅ Merged MRs (4)
 
 ### [account_service: Return error body for HostConsole](https://gerrit.openbmc.org/c/98811)
 - **Change #:** 98811
@@ -71,25 +64,27 @@
 - **Changes:** +68 / -3 lines
 - **Updated:** 2026-12-31 11:04:07.000000000
 
-### [log_services: add unit tests](https://gerrit.openbmc.org/c/98369)
-- **Change #:** 98369
-- **Author:** shivrajnt
-- **Changes:** +96 / -0 lines
-- **Updated:** 2026-12-30 04:41:22.000000000
+## 🔍 Open MRs (8)
 
-### [dbus_utils: Return after InsufficientPrivilege](https://gerrit.openbmc.org/c/97767)
-- **Change #:** 97767
-- **Author:** shivrajnt
-- **Changes:** +34 / -0 lines
-- **Updated:** 2026-12-30 04:33:24.000000000
+### [update_service: send events for task progress](https://gerrit.openbmc.org/c/99018)
+- **Change #:** 99018
+- **Author:** ManojKiran Eda
+- **Updated:** 2027-01-01 07:09:21.000000000
 
-### [virtual_media: add unit tests](https://gerrit.openbmc.org/c/98356)
-- **Change #:** 98356
+### [ethernet: Return 500, not 404, on D-Bus failure](https://gerrit.openbmc.org/c/97741)
+- **Change #:** 97741
 - **Author:** shivrajnt
-- **Changes:** +170 / -0 lines
-- **Updated:** 2026-12-30 04:32:44.000000000
+- **Updated:** 2026-12-31 17:40:53.000000000
 
-## 🔍 Open MRs (11)
+### [task: Add unit tests for task eviction](https://gerrit.openbmc.org/c/94586)
+- **Change #:** 94586
+- **Author:** shivrajnt
+- **Updated:** 2026-12-31 17:04:17.000000000
+
+### [certificate_service: fix errors, add unit tests](https://gerrit.openbmc.org/c/98379)
+- **Change #:** 98379
+- **Author:** shivrajnt
+- **Updated:** 2026-12-31 16:57:50.000000000
 
 ### [telemetry: reject metric URIs with empty segments](https://gerrit.openbmc.org/c/95838)
 - **Change #:** 95838
@@ -111,42 +106,7 @@
 - **Author:** Berlay Chen
 - **Updated:** 2026-12-31 12:45:27.000000000
 
-### [Storage Drives Collection fix for the chassis](https://gerrit.openbmc.org/c/93422)
-- **Change #:** 93422
-- **Author:** bencenagy-9esec
-- **Updated:** 2026-12-30 20:17:43.000000000
-
-### [Storage Drive Items fix for the chassis](https://gerrit.openbmc.org/c/93509)
-- **Change #:** 93509
-- **Author:** bencenagy-9esec
-- **Updated:** 2026-12-30 19:41:53.000000000
-
-### [Storage Drives link for the chassis](https://gerrit.openbmc.org/c/93414)
-- **Change #:** 93414
-- **Author:** bencenagy-9esec
-- **Updated:** 2026-12-30 19:41:29.000000000
-
-### [ethernet: fix getNetmask calculation for 0 prefix length](https://gerrit.openbmc.org/c/98927)
-- **Change #:** 98927
-- **Author:** Asmitha Karunanithi
-- **Updated:** 2026-12-30 16:19:09.000000000
-
-### [Ethernet: Limit FQDN domain labels to 63 octets](https://gerrit.openbmc.org/c/97738)
-- **Change #:** 97738
-- **Author:** rashidmp
-- **Updated:** 2026-12-30 15:22:52.000000000
-
-### [power_supply: Link power supplies and the chassis they power](https://gerrit.openbmc.org/c/98518)
-- **Change #:** 98518
-- **Author:** BillChanJabil
-- **Updated:** 2026-12-30 08:54:12.000000000
-
-### [storage: Use contained_by association for Drive chassis link](https://gerrit.openbmc.org/c/95055)
-- **Change #:** 95055
-- **Author:** Zane Li
-- **Updated:** 2026-12-30 00:12:10.000000000
-
-## 🚧 Work In Progress (6)
+## 🚧 Work In Progress (4)
 
 ### [openbmc: Use declared types for fan data](https://gerrit.openbmc.org/c/99003)
 - **Change #:** 99003
@@ -168,17 +128,7 @@
 - **Author:** Eric Yang
 - **Updated:** 2026-12-31 12:26:09.000000000
 
-### [[WIP] storage drives collection for computer system](https://gerrit.openbmc.org/c/98827)
-- **Change #:** 98827
-- **Author:** bencenagy-9esec
-- **Updated:** 2026-12-30 20:25:21.000000000
-
-### [[WIP] storage drives for computer system](https://gerrit.openbmc.org/c/98707)
-- **Change #:** 98707
-- **Author:** bencenagy-9esec
-- **Updated:** 2026-12-30 20:09:15.000000000
-
-## ❌ Abandoned MRs (3)
+## ❌ Abandoned MRs (2)
 
 ### [eventlog: return InternalError on DBus failures](https://gerrit.openbmc.org/c/98269)
 - **Change #:** 98269
@@ -189,11 +139,6 @@
 - **Change #:** 97743
 - **Author:** shivrajnt
 - **Updated:** 2026-12-31 10:09:44.000000000
-
-### [registries: Add HpmNotSupported to registry](https://gerrit.openbmc.org/c/98706)
-- **Change #:** 98706
-- **Author:** vidyamsx
-- **Updated:** 2026-12-30 05:55:59.000000000
 
 ---
 
