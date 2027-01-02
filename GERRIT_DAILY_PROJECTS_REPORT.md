@@ -1,144 +1,82 @@
 # 📊 Gerrit Activity Report
-**Generated:** 2027-01-01 17:01:24 UTC
+**Generated:** 2027-01-02 15:56:26 UTC
 **Projects:** openbmc/webui-vue, openbmc/phosphor-debug-collector, openbmc/phosphor-inventory-manager, openbmc/phosphor-logging, openbmc/bmcweb
-**Total Changes:** 18
+**Total Changes:** 7
 
 ---
 
 ## Project: [openbmc/webui-vue](https://gerrit.openbmc.org/q/project:openbmc/webui-vue)
-**Period:** 2026-12-31 to 2027-01-01 (1 day)
+**Period:** 2027-01-01 to 2027-01-02 (1 day)
 **Changes:** 0
 
 
 ---
 
 ## Project: [openbmc/phosphor-debug-collector](https://gerrit.openbmc.org/q/project:openbmc/phosphor-debug-collector)
-**Period:** 2026-12-31 to 2027-01-01 (1 day)
+**Period:** 2027-01-01 to 2027-01-02 (1 day)
 **Changes:** 0
 
 
 ---
 
 ## Project: [openbmc/phosphor-inventory-manager](https://gerrit.openbmc.org/q/project:openbmc/phosphor-inventory-manager)
-**Period:** 2026-12-31 to 2027-01-01 (1 day)
+**Period:** 2027-01-01 to 2027-01-02 (1 day)
 **Changes:** 0
 
 
 ---
 
 ## Project: [openbmc/phosphor-logging](https://gerrit.openbmc.org/q/project:openbmc/phosphor-logging)
-**Period:** 2026-12-31 to 2027-01-01 (1 day)
+**Period:** 2027-01-01 to 2027-01-02 (1 day)
 **Changes:** 0
 
 
 ---
 
 ## Project: [openbmc/bmcweb](https://gerrit.openbmc.org/q/project:openbmc/bmcweb)
-**Period:** 2026-12-31 to 2027-01-01 (1 day)
-**Changes:** 18
+**Period:** 2027-01-01 to 2027-01-02 (1 day)
+**Changes:** 7
 
 
-## ✅ Merged MRs (4)
+## ✅ Merged MRs (1)
 
-### [account_service: Return error body for HostConsole](https://gerrit.openbmc.org/c/98811)
-- **Change #:** 98811
+### [redfish: Add SNMP subscription callback unit tests](https://gerrit.openbmc.org/c/95793)
+- **Change #:** 95793
 - **Author:** shivrajnt
-- **Changes:** +25 / -1 lines
-- **Updated:** 2026-12-31 12:20:27.000000000
+- **Changes:** +218 / -0 lines
+- **Updated:** 2027-01-02 02:39:41.000000000
 
-### [redfish: Refactor MetricReport lambdas](https://gerrit.openbmc.org/c/95580)
-- **Change #:** 95580
-- **Author:** Palaniappan Arunachalam
-- **Changes:** +83 / -72 lines
-- **Updated:** 2026-12-31 12:19:14.000000000
+## 🔍 Open MRs (6)
 
-### [Add null and empty guards before dereference](https://gerrit.openbmc.org/c/96275)
-- **Change #:** 96275
-- **Author:** Ishita Agarwal
-- **Changes:** +12 / -5 lines
-- **Updated:** 2026-12-31 11:09:53.000000000
-
-### [Fix SetPointOffset translation for PATCH path](https://gerrit.openbmc.org/c/94846)
-- **Change #:** 94846
+### [Skip PIDs outside active thermal profile](https://gerrit.openbmc.org/c/94848)
+- **Change #:** 94848
 - **Author:** shivrajnt
-- **Changes:** +68 / -3 lines
-- **Updated:** 2026-12-31 11:04:07.000000000
+- **Updated:** 2027-01-02 04:36:26.000000000
 
-## 🔍 Open MRs (8)
+### [update_service: stop uploads when busy](https://gerrit.openbmc.org/c/96570)
+- **Change #:** 96570
+- **Author:** shivrajnt
+- **Updated:** 2027-01-02 04:21:43.000000000
+
+### [redfish: Validate SNMP destinations and support IPv6](https://gerrit.openbmc.org/c/96059)
+- **Change #:** 96059
+- **Author:** shivrajnt
+- **Updated:** 2027-01-02 04:15:34.000000000
 
 ### [update_service: send events for task progress](https://gerrit.openbmc.org/c/99018)
 - **Change #:** 99018
 - **Author:** ManojKiran Eda
-- **Updated:** 2027-01-01 07:09:21.000000000
+- **Updated:** 2027-01-01 22:48:36.000000000
 
-### [ethernet: Return 500, not 404, on D-Bus failure](https://gerrit.openbmc.org/c/97741)
-- **Change #:** 97741
-- **Author:** shivrajnt
-- **Updated:** 2026-12-31 17:40:53.000000000
-
-### [task: Add unit tests for task eviction](https://gerrit.openbmc.org/c/94586)
-- **Change #:** 94586
-- **Author:** shivrajnt
-- **Updated:** 2026-12-31 17:04:17.000000000
-
-### [certificate_service: fix errors, add unit tests](https://gerrit.openbmc.org/c/98379)
-- **Change #:** 98379
-- **Author:** shivrajnt
-- **Updated:** 2026-12-31 16:57:50.000000000
+### [ethernet: fix getNetmask calculation for 0 prefix length](https://gerrit.openbmc.org/c/98927)
+- **Change #:** 98927
+- **Author:** Asmitha Karunanithi
+- **Updated:** 2027-01-01 22:46:45.000000000
 
 ### [telemetry: reject metric URIs with empty segments](https://gerrit.openbmc.org/c/95838)
 - **Change #:** 95838
 - **Author:** Eric Liu
-- **Updated:** 2026-12-31 16:32:52.000000000
-
-### [http: return empty 400 for invalid request target early](https://gerrit.openbmc.org/c/98587)
-- **Change #:** 98587
-- **Author:** Chandra Harkude
-- **Updated:** 2026-12-31 16:20:48.000000000
-
-### [openbmc: Resolve fan controllers and zone owners](https://gerrit.openbmc.org/c/98653)
-- **Change #:** 98653
-- **Author:** Eric Yang
-- **Updated:** 2026-12-31 13:26:02.000000000
-
-### [Answer 405 before checking preconditions](https://gerrit.openbmc.org/c/98456)
-- **Change #:** 98456
-- **Author:** Berlay Chen
-- **Updated:** 2026-12-31 12:45:27.000000000
-
-## 🚧 Work In Progress (4)
-
-### [openbmc: Use declared types for fan data](https://gerrit.openbmc.org/c/99003)
-- **Change #:** 99003
-- **Author:** Eric Yang
-- **Updated:** 2026-12-31 14:50:00.000000000
-
-### [openbmc: Resolve fan zone chassis before writes](https://gerrit.openbmc.org/c/98953)
-- **Change #:** 98953
-- **Author:** Eric Yang
-- **Updated:** 2026-12-31 12:48:44.000000000
-
-### [openbmc: Check fan zone fail-safe percentages](https://gerrit.openbmc.org/c/98943)
-- **Change #:** 98943
-- **Author:** Eric Yang
-- **Updated:** 2026-12-31 12:48:10.000000000
-
-### [openbmc: Check required fields for new fan objects](https://gerrit.openbmc.org/c/98654)
-- **Change #:** 98654
-- **Author:** Eric Yang
-- **Updated:** 2026-12-31 12:26:09.000000000
-
-## ❌ Abandoned MRs (2)
-
-### [eventlog: return InternalError on DBus failures](https://gerrit.openbmc.org/c/98269)
-- **Change #:** 98269
-- **Author:** shivrajnt
-- **Updated:** 2026-12-31 10:10:56.000000000
-
-### [eventlog: Return InternalError on D-Bus failure](https://gerrit.openbmc.org/c/97743)
-- **Change #:** 97743
-- **Author:** shivrajnt
-- **Updated:** 2026-12-31 10:09:44.000000000
+- **Updated:** 2027-01-01 22:42:03.000000000
 
 ---
 
